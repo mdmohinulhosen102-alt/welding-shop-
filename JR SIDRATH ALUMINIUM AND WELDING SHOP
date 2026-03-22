@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JR SIDRATH ALUMINIUM AND WELDING SHOP</title>
+<style>
+body {margin:0; font-family: Arial, sans-serif; background:#f8f9fa;}
+header {background:#111; color:#f4b400; padding:20px; text-align:center;}
+nav {background:#222; padding:10px; text-align:center;}
+nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+nav a:hover {color:#f4b400;}
+.hero {background:url('https://via.placeholder.com/1200x400') no-repeat center; background-size:cover; color:white; text-align:center; padding:100px 20px;}
+.hero h2 {font-size:40px;}
+.section {padding:40px; text-align:center;}
+.services {display:flex; flex-wrap:wrap; justify-content:center;}
+.card {width:250px; margin:15px; padding:20px; border:1px solid #ddd; border-radius:10px; background:white;}
+footer {background:#000; color:white; text-align:center; padding:15px;}
+iframe {width:100%; height:300px; border:0; border-radius:10px;}
+button {padding:10px 20px; border:none; background:#f4b400; color:black; cursor:pointer; font-weight:bold; border-radius:5px;}
+.whatsapp {position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px; border-radius:50%; text-decoration:none; font-size:20px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>JR SIDRATH ALUMINIUM AND WELDING SHOP</h1>
+<p>Strong • Reliable • Professional</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Expert Aluminium & Welding Services</h2>
+<p>We provide high-quality aluminium and welding solutions</p>
+<button onclick="window.location.href='#contact'">Contact Now</button>
+</section>
+
+<section id="services" class="section">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">
+<h3>Aluminium Work</h3>
+<p>All types of aluminium fabrication</p>
+</div>
+<div class="card">
+<h3>Gate & Grill</h3>
+<p>Custom gate and grill design & installation</p>
+</div>
+<div class="card">
+<h3>stainless steel</h3>
+<p>Fast and reliable repair solutions</p>
+</div>
+</div>
+</section>
+
+<section id="about" class="section">
+<h2>About Us</h2>
+<p>JR SIDRATH ALUMINIUM AND WELDING SHOP provides trusted and professional welding and aluminium services with years of experience in Abu Dhabi.</p>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact Us</h2>
+<p>📞 Mobile: 0551700712 / 0556278243</p>
+<p>💬 WhatsApp: 0556278243</p>
+<p>📍 Location: Musaffah M11, Abu Dhabi (Near Tikka To Night Restaurant)</p>
+
+<!-- Google Map -->
+<iframe src="https://maps.google.com/maps?q=Musaffah%20M11%20Abu%20Dhabi&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+<p>© 2026 JR SIDRATH ALUMINIUM AND WELDING SHOP. All Rights Reserved.</p>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/971556278243" target="_blank" class="whatsapp">💬</a>
+
+</body>
+</html>
